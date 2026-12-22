@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مَدار — محاسبة وفواتير</title>
+<meta name="description" content="فواتير بعميلها وضريبتها، مدفوعات متسجلة، وملخص للربح.">
+<link rel="canonical" href="https://madar-accounting.surge.sh/">
+<meta name="theme-color" content="#115e59">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مَدار">
+<meta property="og:title" content="مَدار — محاسبة وفواتير">
+<meta property="og:description" content="فواتير بعميلها وضريبتها، مدفوعات متسجلة، وملخص للربح.">
+<meta property="og:url" content="https://madar-accounting.surge.sh/">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+  <meta property="og:image" content="https://madar-accounting.surge.sh/assets/og.png">
+  <meta property="og:image:secure_url" content="https://madar-center.pages.dev/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="مَدار — نظام إدارة سنتر تعليمي">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مَدار — محاسبة وفواتير">
+  <meta name="twitter:description" content="فواتير بعميلها وضريبتها، مدفوعات متسجلة، وملخص للربح.">
+  <meta name="twitter:image" content="https://madar-accounting.surge.sh/assets/og.png">
+</head>
+<body>
+<div class="demo-bar" id="demoBar"></div>
+<header class="top">
+  <a class="brand" href="#/inv">
+    <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="22" rx="5"/><path d="M10 3v6M22 3v6M4 13h24"/><path d="M11 20h4M17 20h4M11 24h4"/></svg>
+    <span><b id="brandName">مَدار</b><small id="brandSub">نظام إدارة سنتر تعليمي</small></span>
+  </a>
+  <div class="top-actions">
+    <span class="co-name" id="coName"></span>
+    <button class="lang" type="button" id="langBtn">EN</button>
+  </div>
+</header>
+<div class="shell">
+  <nav class="side" id="side" aria-label="main"></nav>
+  <main id="app" tabindex="-1"></main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="main"></nav>
+<div class="modal" id="modal" hidden><div class="modal-card" id="modalCard"></div></div>
+<div class="toast" id="toast" hidden></div>
+<script src="/data.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
